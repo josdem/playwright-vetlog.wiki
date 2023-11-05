@@ -3,7 +3,7 @@ Json reporter produces an object with all information about the test run.
 
 ## Browsers
 
-| Browser |  Tests Ignored  | Tests run  |  Retries  |  Passed  |  Failed  |
+| Browser |  Tests Ignored  | Tests ran  |  Retries  |  Passed  |  Failed  |
 | -----   | -----           | -----      |   -----   |  -----   |  -----   |
 | Chrome  |   0             |  1         |   0       |   1      |   0      |
 | Firefox |   0             |  1         |   0       |   1      |   0      |
