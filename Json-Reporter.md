@@ -12,8 +12,6 @@ Json reporter produces an object with all information about the test run.
 
 ## Suites
 
-**Type: Story**
-
 **Issue: [US3](https://github.com/josdem/vetlog-spring-boot/wiki/US3)**
 
 |  Title                  |  File               |  Status   |  Duration |
