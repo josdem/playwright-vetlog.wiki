@@ -11,3 +11,9 @@ Json reporter produces an object with all information about the test run.
 | Total   |   0          |  3        |  0      |  3     |  0     |
 
 ## Suites
+
+Type: Story
+Issue: [US3](https://github.com/josdem/vetlog-spring-boot/wiki/US3)
+
+| Title                  |  File               |  Status   | Duration |
+| should login as a user |  e2e/login.spec.ts  |  passed   |  1516    |
